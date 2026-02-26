@@ -1,17 +1,8 @@
-// =====================================================================
-// CORE 50 SOE Registration Form — Index.js
-// =====================================================================
-// HOW TO CONNECT TO GOOGLE SHEETS:
-//  1. Open your Google Sheet → Extensions → Apps Script
-//  2. Paste the contents of GoogleAppsScript.gs → Save
-//  3. Deploy → New Deployment → Web App
-//     (Execute as: Me | Who has access: Anyone)
-//  4. Copy the Web App URL and paste it below
-// =====================================================================
+
 
 const FORM_CONFIG = {
-    // ⬇ PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE ⬇
-    googleSheetEndpoint: 'https://script.google.com/macros/s/AKfycbyV9jA0cIBpSb20Mla9WFAwNqZGnPcfdUA-H3-iW8SYS3dOw6m4C2AybnOnb6H_hMEP/exec',
+   
+    googleSheetEndpoint: 'https://script.google.com/macros/s/AKfycbxDdQmYpPc7vfjOaGir6tns0eIE5ArQjFsEfLnUZMqzj243DoCI4wyPZKjK3lKVI4lP/exec',
     eventDateTime: 'Saturday, 11th April 2026 | Starting 9:00 AM'
 };
 
