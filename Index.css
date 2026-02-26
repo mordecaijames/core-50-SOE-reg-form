@@ -538,7 +538,6 @@ button {
 .footer-brand-logo {
     display: flex;
     align-items: center;
-    background: var(--dark-text);
     border-radius: 6px;
     padding: 4px 8px;
 }
